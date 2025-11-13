@@ -6,5 +6,5 @@ numo-narray-alt is a fork of [Numo::NArray's master branch](https://github.com/r
 * :bug: fix: define length instance variable in Range: [036fcb5](https://github.com/yoshoku/numo-narray-alt/commit/036fcb5b6d69aa2030a068abcdec9604777ea816)
   * These commits fixed segmentation fault that occurred under certain conditions.
 * :sparkles: feat: add `mean`, `var`, `stddev` and `rms` methods to integer type arrays such as Numo::Int32 and Numo::UInt32: [Numo::Int32#mean](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/Int32.html#mean-instance_method)
-* :sparkles: feat: implement `cov` method: [8fb42d9](https://github.com/yoshoku/numo-narray-alt/commit/8fb42d967fd6280059cf4093a9abbd9d989bb904)
+* :sparkles: feat: implement `cov` method: [Numo::NArray#cov](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/NArray.html#cov-instance_method)
 * :sparkles: feat: add `argsort` method to classes that have the `sort_index` method: [Numo::NArray#argsort](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/NArray.html#argsort-instance_method)
