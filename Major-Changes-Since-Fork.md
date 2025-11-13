@@ -1,0 +1,10 @@
+numo-narray-alt is a fork of [Numo::NArray's master branch](https://github.com/ruby-numo/numo-narray/tree/95c05257349b954c027c2284834408736244662a). Below are the major changes since the fork:
+
+* :bug: fix: make loop condition explicit to prevent incorrect optimization: [c12364b](https://github.com/yoshoku/numo-narray-alt/commit/c12364b24fab20bab1b0353cf17b7f32e5fb9a74)
+  * This commit is a bug fix for [the issue of `sort_index` method](https://github.com/ruby-numo/numo-narray/issues/243) caused by excessive optimization from the `-fpredictive-commoning` option.
+* :bug: fix: prevent negative array index when na->base.ndim is zero: [5820a54](https://github.com/yoshoku/numo-narray-alt/commit/5820a54c8cd6dfcd3bfc1c86051ec85138db27f9)
+* :bug: fix: define length instance variable in Range: [036fcb5](https://github.com/yoshoku/numo-narray-alt/commit/036fcb5b6d69aa2030a068abcdec9604777ea816)
+  * These commits fixed segmentation fault that occurred under certain conditions.
+* :sparkles: feat: add `mean`, `var`, `stddev` and `rms` methods to integer type arrays such as Numo::Int32 and Numo::UInt32: [Numo::Int32#mean](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/Int32.html#mean-instance_method)
+* :sparkles: feat: implement `cov` method: [8fb42d9](https://github.com/yoshoku/numo-narray-alt/commit/8fb42d967fd6280059cf4093a9abbd9d989bb904)
+* :sparkles: feat: add `argsort` method to classes that have the sort_index method: [Numo::NArray#argsort](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/NArray.html#argsort-instance_method)
