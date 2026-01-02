@@ -6,6 +6,8 @@ numo-narray-alt is a fork of [Numo::NArray's master branch](https://github.com/r
 * :bug: fix: define length instance variable in Range: [036fcb5](https://github.com/yoshoku/numo-narray-alt/commit/036fcb5b6d69aa2030a068abcdec9604777ea816)
   * These commits fixed segmentation fault that occurred under certain conditions.
 * :bug: fix: fix `log2` and `log10` methods in `Numo::SComplex::Math` and `Numo::DComplex::Math` to calculate correctly: [289b747](https://github.com/yoshoku/numo-narray-alt/commit/289b747f16adb9209835172db8024970326ad52c)
+* :bug: fix: convert max to double in rand method of Numo::RObject: [ea94492](https://github.com/yoshoku/numo-narray-alt/compare/9e9e4ea...ea94492)
+  * This commit fixed maximum value specification not working in rand method of Numo::RObject.
 * :sparkles: feat: add `mean`, `var`, `stddev` and `rms` methods to integer type arrays such as Numo::Int32 and Numo::UInt32: [Numo::Int32#mean](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/Int32.html#mean-instance_method)
 * :sparkles: feat: implement `cov` method: [Numo::NArray#cov](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/NArray.html#cov-instance_method)
 * :sparkles: feat: add `argsort` method to classes that have the `sort_index` method: [Numo::NArray#argsort](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/NArray.html#argsort-instance_method)
