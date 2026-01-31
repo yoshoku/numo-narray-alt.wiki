@@ -10,6 +10,7 @@ numo-narray-alt is a fork of [Numo::NArray's master branch](https://github.com/r
   * This commit fixed maximum value specification not working in rand method of Numo::RObject.
 * :bug: fix: use correct array index for mod result in divmod macro for Numo::RObject: [687b3bf](https://github.com/yoshoku/numo-narray-alt/commit/687b3bf5588c46212b71d75d8a17487b4de7122e)
   * This commit fixed the Numo::RObject#divmod method not returning the modula result.
+* :bug: fix: fix the instability  of `poly` method due to unsigned integer underflow and uninitialized dim field: [c4755ac](https://github.com/yoshoku/numo-narray-alt/commit/c4755acabc6621f5e3302ebe1f535dceb0496938)
 * :sparkles: feat: add `mean`, `var`, `stddev` and `rms` methods to integer type arrays such as Numo::Int32 and Numo::UInt32: [Numo::Int32#mean](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/Int32.html#mean-instance_method)
 * :sparkles: feat: implement `cov` method: [Numo::NArray#cov](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/NArray.html#cov-instance_method)
 * :sparkles: feat: add `argsort` method to classes that have the `sort_index` method: [Numo::NArray#argsort](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/NArray.html#argsort-instance_method)
