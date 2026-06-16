@@ -14,6 +14,7 @@ numo-narray-alt is a fork of [Numo::NArray's master branch](https://github.com/r
 * :bug: fix: fix memory leaks caused by not freeing allocated shape arrays: [#9](https://github.com/yoshoku/numo-narray-alt/issues/9), [c5b768d8](https://github.com/yoshoku/numo-narray-alt/commit/c5b768d8ccec0a39beebf07bb85ae01cf0731c7f), [4018e657](https://github.com/yoshoku/numo-narray-alt/commit/4018e657552d9a209059e06a3e63bddfd4f96939)
 * :bug: fix: fix out-of-bounds access to `na1->stridx` when `q[i].orig_dim` exceeds `na1->base.ndim` in dot operation of view:
   [cd2f136](https://github.com/yoshoku/numo-narray-alt/commit/cd2f136a3d73ef4ba33229c0c416c4d21ad0631d)
+* :bug: fix: fix double macro argument reference causing double yield in the map methods of SFloat and DFloat: [#11](https://github.com/yoshoku/numo-narray-alt/pull/11)
 * :sparkles: feat: add `mean`, `var`, `stddev` and `rms` methods to integer type arrays such as Numo::Int32 and Numo::UInt32: [Numo::Int32#mean](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/Int32.html#mean-instance_method)
 * :sparkles: feat: implement `cov` method: [Numo::NArray#cov](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/NArray.html#cov-instance_method)
 * :sparkles: feat: add `argsort` method to classes that have the `sort_index` method: [Numo::NArray#argsort](https://gemdocs.org/gems/numo-narray-alt/0.9.7/Numo/NArray.html#argsort-instance_method)
